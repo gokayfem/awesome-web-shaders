@@ -384,3 +384,25 @@ Contributions are very welcome! Read the [contribution guidelines](contributing.
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
 To the extent possible under law, the authors have waived all copyright and related or neighboring rights to this work.
+
+## Citing this fork
+
+For the original work, please cite [owenob1/awesome-web-shaders](https://github.com/owenob1/awesome-web-shaders) and follow its citation instructions. Use the entry below to identify this fork.
+
+Fork maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026awesomewebshaders,
+  author       = {{owenob1/awesome-web-shaders contributors} and Gökay Aydoğan},
+  title        = {{awesome-web-shaders (gokayfem fork of owenob1/awesome-web-shaders)}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/awesome-web-shaders}},
+  note         = {GitHub fork of owenob1/awesome-web-shaders, maintained by gokayfem},
+  url          = {https://github.com/gokayfem/awesome-web-shaders}
+}
+```
+
+</details>
